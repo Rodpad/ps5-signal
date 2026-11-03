@@ -1,3 +1,5 @@
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/H5L629ZHNX)
+
 # ps5-signal
 
 A background payload for the PS5 that plays **beep sequences** and **LED sequences** (brightness and colour)
