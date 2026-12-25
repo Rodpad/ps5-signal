@@ -3,6 +3,13 @@
 All notable changes to this project are documented here. The format is based
 on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [Unreleased]
+
+### Changed
+- Built with the PS5 payload SDK at commit `dfcd88c` instead of release v0.43, which stopped at firmware 13.60: a
+  payload built with it ends before it starts on anything newer. The SDK now knows firmwares up to 14.42. On a
+  14.23 console the startup tune, the light run and the held colour work.
+
 ## [v0.2.1] - 2026-10-19
 
 ### Changed

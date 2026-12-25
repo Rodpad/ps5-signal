@@ -8,7 +8,7 @@ so a payload, a game port or a web page on the console can beep or light the con
 internal functions itself. A homebrew app can't drive these itself: they need a system process's rights, which
 only this payload takes.
 
-Tested on a 13.60 PS5 pro.
+Tested on a 13.60 PS5 pro. On 14.23 the startup tune, the light run and the held colour have been tried.
 
 ## What the console allows
 
@@ -180,8 +180,9 @@ curl http://<console>:9150/indicator/raw
 
 ## Building
 
-You need Linux or WSL with Docker and Python 3. `build.sh` downloads the PS5 payload SDK (v0.43, checked by
-sha256) into `.deps/` and builds in a container.
+You need Linux or WSL with Docker, Git and Python 3. `build.sh` fetches the PS5 payload SDK at a pinned commit (the
+first with firmware 14.42; it also knows 14.23, which release v0.50 doesn't) into `.deps/` and builds both in a
+container.
 
 ```sh
 docker build -t ps5-signal-build docker   # once
